@@ -44,7 +44,7 @@
   "@id": "https://khc901115.github.io/myof-studio/#business",
   "name": "마이오브공방",
   "alternateName": ["MYOF Wood Studio", "마이오브 목공방", "마이오브"],
-  "description": "서울 광진구 건대입구역 4번 출구에서 도보 8분 거리에 있는 목공방. 원목 도마, 원목 타일 트레이, 자작나무 스툴, 원목 무드등 등 원데이클래스 7종과 정규반·창업반, 주문제작, 기업·학교 단체 출강을 운영합니다.",
+  "description": "서울 광진구 건대입구역 4번 출구에서 도보 8분 거리에 있는 목공방. 원목 도마, 원목 타일 트레이, 자작나무 스툴, 원목 무드등 등 원데이클래스 7종과 정규반·창업반, 주문제작, 기업·학교 단체 출강을 운영합니다. 2022년부터 누적 160건+ 출장·단체 강의를 진행했으며, 단일 회차 최대 81명, 서울·경기·인천 전 지역 출강과 공방 단체 방문이 가능합니다.",
   "url": "https://khc901115.github.io/myof-studio/",
   "telephone": "+82-10-4429-6522",
   "priceRange": "₩40,000–₩110,000",
@@ -283,7 +283,7 @@
       "name": "단체 출강·기업·학교 수업도 하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네, 기업 워크숍과 학교·관공서 단체 출강을 운영하고 있습니다. SK하이닉스, LG유플러스, 삼성SDI 등 기업과 초·중·고등학교, 주민센터·복지관 등에 100회 이상 출강했습니다. 인원과 장소, 원하는 품목을 알려 주시면 맞춰서 진행합니다."
+        "text": "네, 기업 워크숍과 학교·관공서·복지기관 단체 출강을 운영하고 있습니다. 2022년부터 누적 160건+ 출강했고, SK하이닉스 24회, LG유플러스·삼성SDI 등 기업과 초·중·고·대학교, 주민센터·복지관·청소년·청년센터에서 함께했습니다. 단일 회차 최대 81명을 진행한 이력이 있으며, 서울·경기·인천 전 지역 출강과 공방 단체 방문을 모두 진행합니다. 인원과 장소, 원하는 품목을 알려 주시면 맞춰서 진행합니다."
       }
     },
     {
@@ -479,6 +479,13 @@
   .clients p strong{color:#fff}
   .clients .client-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
   .clients .client-tags span{border:1px solid rgba(243,231,214,.28);border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:600;color:#f3e7d6}
+  .group-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+  .group-stats .stat{padding:20px 18px}
+  .group-stats .stat-num{font-size:34px}
+  .group-info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  .group-info > div{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-sm)}
+  .group-info h4{font-size:13px;font-weight:800;color:var(--accent-deep);letter-spacing:.02em;margin-bottom:6px}
+  .group-info p{font-size:13.5px;color:var(--muted);line-height:1.65}
 
   /* ---------- Location ---------- */
   .location{background:linear-gradient(180deg,#f1e9dc 0%,#f6f1e8 100%)}
@@ -578,6 +585,8 @@
     .brand-text small{display:none}
     .footer-grid{grid-template-columns:1fr 1fr}
     .footer-brand{grid-column:1/-1}
+    .group-stats{grid-template-columns:repeat(2,1fr)}
+    .group-info{grid-template-columns:1fr}
   }
   @media (max-width:620px){
     body{font-size:16px}
@@ -601,6 +610,9 @@
     .stats{gap:10px}
     .stat{padding:18px 16px}
     .stat-num{font-size:32px}
+    .group-stats{gap:10px}
+    .group-stats .stat{padding:16px 14px}
+    .group-stats .stat-num{font-size:28px}
     .faq-a{padding:0 18px 20px 18px}
     details.faq summary{padding:18px 18px}
     .price-note{flex-direction:column;align-items:flex-start}
@@ -777,8 +789,8 @@
 
         <div class="stats" aria-label="공방 주요 숫자">
           <div class="stat">
-            <div class="stat-num">100<small>+</small></div>
-            <p><span class="ko">기업·학교·관공서 단체 출강</span><span class="en">Corporate, school &amp; public group classes</span></p>
+            <div class="stat-num">160<small>+</small></div>
+            <p><span class="ko">누적 기업·학교·관공서 단체 출강</span><span class="en">Corporate, school &amp; public group classes</span></p>
           </div>
           <div class="stat">
             <div class="stat-num">7<small><span class="ko">종</span><span class="en"> kinds</span></small></div>
@@ -962,17 +974,52 @@
       </div>
 
       <div class="clients">
-        <div class="num">100<small><span class="ko">회 이상 출강</span><span class="en">+ off-site classes</span></small></div>
+        <div class="num">160+<small><span class="ko">누적 출장·단체 강의</span><span class="en">group &amp; off-site classes</span></small></div>
         <div>
           <p>
-            <span class="ko"><strong>100회 이상 출강 이력.</strong> SK하이닉스, LG유플러스, 삼성SDI 등 기업과 초·중·고등학교, 주민센터·복지관·청소년·청년센터 등 관공서에 목공 수업을 진행해 왔습니다. 인원과 장소, 원하는 품목을 알려 주시면 프로그램을 맞춰 드립니다.</span>
-            <span class="en"><strong>100+ off-site classes and counting.</strong> We have taught woodworking for companies such as SK hynix, LG Uplus and Samsung SDI, as well as elementary, middle and high schools, community centers, welfare centers and youth centers. Tell us your group size, venue and preferred project, and we'll tailor the program.</span>
+            <span class="ko"><strong>2022년부터 누적 160건+ 출장·단체 강의.</strong> 공공·지자체·복지기관, 기업(SK하이닉스 24회 출강, LG유플러스·삼성SDI 등), 초·중·고·대학교와 함께했습니다. 한 번 불러본 기관 16곳이 다시 찾아 블로그 출강 기록의 51.9%를 차지하고, 단일 회차 최대 81명까지 진행했습니다. 인원과 장소, 원하는 품목을 알려 주시면 프로그램을 맞춰 드립니다.</span>
+            <span class="en"><strong>160+ group and off-site classes since 2022.</strong> We have worked with public agencies, local governments and welfare centers; companies such as SK hynix (24 sessions), LG Uplus and Samsung SDI; and elementary, middle and high schools and universities. Sixteen institutions have rebooked us, accounting for 51.9% of our blogged sessions, and our largest single session served 81 participants. Tell us your group size, venue and preferred project, and we'll tailor the program.</span>
           </p>
           <div class="client-tags" aria-label="함께한 기관">
             <span>SK하이닉스</span><span>LG유플러스</span><span>삼성SDI</span>
-            <span class="ko">초·중·고등학교</span><span class="en">Elementary · Middle · High Schools</span>
+            <span class="ko">공공·지자체·복지기관</span><span class="en">Public &amp; Welfare Organizations</span>
+            <span class="ko">초·중·고·대학교</span><span class="en">Schools &amp; Universities</span>
             <span class="ko">주민센터·복지관·청년센터</span><span class="en">Community &amp; Youth Centers</span>
           </div>
+        </div>
+      </div>
+
+      <div class="group-stats" aria-label="단체·출장 실적 핵심 수치">
+        <div class="stat">
+          <div class="stat-num">160<small>+</small></div>
+          <p><span class="ko">누적 출장·단체 강의 (2022~2026)</span><span class="en">Group &amp; off-site classes (2022–2026)</span></p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">81<small><span class="ko">명</span><span class="en"> people</span></small></div>
+          <p><span class="ko">단일 회차 최대 진행 인원</span><span class="en">Largest single session</span></p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">16<small><span class="ko">곳</span><span class="en"> orgs</span></small></div>
+          <p><span class="ko">다시 찾아준 반복 기관 (블로그 기록의 51.9%)</span><span class="en">Institutions that booked again (51.9% of blogged sessions)</span></p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">24<small><span class="ko">회</span><span class="en"> sessions</span></small></div>
+          <p><span class="ko">SK하이닉스 출강 (2024~2026)</span><span class="en">SK hynix sessions (2024–2026)</span></p>
+        </div>
+      </div>
+
+      <div class="group-info">
+        <div>
+          <h4><span class="ko">주요 고객 유형</span><span class="en">Who we work with</span></h4>
+          <p><span class="ko">공공·지자체·복지기관, 기업, 초·중·고·대학교</span><span class="en">Public agencies, local governments and welfare centers, companies, and elementary, middle and high schools and universities</span></p>
+        </div>
+        <div>
+          <h4><span class="ko">인기 단체 품목</span><span class="en">Popular group projects</span></h4>
+          <p><span class="ko">원목 도마(가장 많이 선택), 타일 트레이, 가구·수납 — 도마·타일 트레이 등 전 품목 단체 키트·공구 세팅</span><span class="en">Wooden cutting board (most chosen), tile tray, furniture &amp; storage — group kits and tools set up for cutting boards, tile trays and more</span></p>
+        </div>
+        <div>
+          <h4><span class="ko">출강 권역</span><span class="en">Service area</span></h4>
+          <p><span class="ko">서울·경기·인천 전 지역 출강, 건대입구역 공방 단체 방문도 가능</span><span class="en">All of Seoul, Gyeonggi and Incheon — or book a group visit at our studio near Konkuk Univ. Station</span></p>
         </div>
       </div>
     </div>
@@ -1198,7 +1245,7 @@
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
           </summary>
           <div class="faq-a">
-            <p><span class="ko">네, 기업 워크숍과 학교·관공서 단체 출강을 운영하고 있습니다. SK하이닉스, LG유플러스, 삼성SDI 등 기업과 초·중·고등학교, 주민센터·복지관 등에 100회 이상 출강했습니다. 인원과 장소, 원하는 품목을 알려 주시면 맞춰서 진행합니다.</span><span class="en">Yes. We have led 100+ off-site classes for companies such as SK hynix, LG Uplus and Samsung SDI, as well as schools, community centers, welfare centers and public offices. Tell us your group size, venue and preferred project, and we'll tailor the session.</span></p>
+            <p><span class="ko">네, 기업 워크숍과 학교·관공서·복지기관 단체 출강을 운영하고 있습니다. 2022년부터 누적 160건+ 출강했고, SK하이닉스 24회, LG유플러스·삼성SDI 등 기업과 초·중·고·대학교, 주민센터·복지관·청소년·청년센터에서 함께했습니다. 단일 회차 최대 81명을 진행한 이력이 있으며, 서울·경기·인천 전 지역 출강과 공방 단체 방문을 모두 진행합니다. 인원과 장소, 원하는 품목을 알려 주시면 맞춰서 진행합니다.</span><span class="en">Yes. We run corporate workshops and group classes for schools, public offices and welfare centers. Since 2022 we have led 160+ group and off-site classes, including 24 sessions for SK hynix and classes for LG Uplus, Samsung SDI and others, as well as elementary, middle and high schools, universities, community centers, welfare centers and youth centers. Our largest single session reached 81 participants, and we travel across Seoul, Gyeonggi and Incheon or welcome groups at our studio. Tell us your group size, venue and preferred project, and we'll tailor the session.</span></p>
           </div>
         </details>
 
