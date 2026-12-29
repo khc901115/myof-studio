@@ -1,0 +1,80 @@
+# 마이오브공방 (MYOF Wood Studio)
+
+> 서울 광진구 건대입구역 4번 출구에서 도보 8분 거리의 목공방. 원목 도마·타일 트레이·자작나무 스툴·무드등 등 원데이클래스 7종(40,000원~110,000원, 약 1.5~3시간)과 정규반·창업반, 주문제작, 기업·학교 단체 출강을 운영합니다.
+>
+> A woodworking studio in Gwangjin-gu, Seoul, an 8-minute walk from Konkuk University Station Exit 4. We run seven beginner-friendly one-day woodworking classes (KRW 40,000–110,000, about 1.5–3 hours), regular and startup courses, custom woodwork, and off-site group workshops for companies and schools.
+
+- 공식 웹페이지 (한국어·English, 1페이지): https://khc901115.github.io/myof-studio/
+- 예약 페이지: https://link.inpock.co.kr/myof_studio
+- 대표 전화: 010-4429-6522 (+82-10-4429-6522)
+- 기준일: 2026-12-16 (가격·소요시간·영업시간 기준)
+
+## 기본 정보 (Key Facts)
+
+- 상호: 마이오브공방 (MYOF Wood Studio, 마이오브 목공방)
+- 주소: 서울특별시 광진구 아차산로38길 7 지층 (자양동), 우편번호 05066 / B1, 7 Achasan-ro 38-gil, Gwangjin-gu, Seoul, Republic of Korea
+- 오시는 길: 지하철 2·7호선 건대입구역 4번 출구에서 도보 8분 (약 480m)
+- 좌표: 위도 37.538072, 경도 127.074986
+- 영업시간: 매일 09:00 ~ 21:00 (예약제 운영) / Daily 09:00–21:00, by reservation
+- 전화: 010-4429-6522
+- 주차: 무료 주차 가능 (자리 한정, 방문 전 전화 문의)
+- 가격대: 1인 40,000원~110,000원 (원데이클래스) / KRW 40,000–110,000 per person
+- 언어: 한국어, English (웹페이지 상단 EN/한국어 전환)
+- 주요 서비스: 원데이클래스, 정규반, 창업반, 주문제작, 기업·학교·관공서 단체 출강
+
+## 원데이클래스 7종 (One-Day Classes, 1인 기준)
+
+모든 클래스는 예약제로 운영되며, 초보자도 참여할 수 있고 완성한 작품은 당일 가져갈 수 있습니다. 가격은 1인 기준입니다.
+
+1. [원목 도마 만들기 (Wooden Cutting Board)](https://khc901115.github.io/myof-studio/#classes) — 65,000원, 약 2시간. 원목을 재단하고 다듬어 도마를 완성합니다.
+2. [원목 타일 트레이 만들기 (Wooden Tile Tray)](https://khc901115.github.io/myof-studio/#classes) — 70,000원, 약 2시간. 좋아하는 색과 패턴으로 타일 트레이를 완성합니다.
+3. [자작나무 스툴 만들기 (Birch Stool)](https://khc901115.github.io/myof-studio/#classes) — 90,000원, 약 2.5~3시간. 자작나무 원목을 다듬고 조립해 스툴을 완성합니다.
+4. [원목 무드등 만들기 (Wooden Mood Lamp)](https://khc901115.github.io/myof-studio/#classes) — 110,000원, 약 2.5~3시간. 원목과 빛을 조합해 무드등을 만듭니다.
+5. [원목 인센스 하우스 (Wooden Incense House)](https://khc901115.github.io/myof-studio/#classes) — 55,000원, 약 1.5~2시간. 향이 머무는 작은 원목 인센스 하우스를 만듭니다.
+6. [우드 자개 티코스터 (Wood & Mother-of-Pearl Coaster)](https://khc901115.github.io/myof-studio/#classes) — 40,000원, 약 1.5시간. 원목 위에 자개를 올려 티코스터를 만듭니다.
+7. [리얼 고재 트레이 (Reclaimed Wood Tray)](https://khc901115.github.io/myof-studio/#classes) — 70,000원, 약 2시간. 시간의 흔적이 남은 고재로 빈티지 트레이를 만듭니다.
+
+예약·일정 확인: https://link.inpock.co.kr/myof_studio 또는 전화 010-4429-6522
+
+## 정규반·창업반·주문제작·단체 출강
+
+- [정규반 (Regular Course)](https://khc901115.github.io/myof-studio/#groups): 목공 기계와 공구의 기초부터 가구 제작까지 단계별로 배우는 실전 클래스. 일정은 인스타그램 @myof_daily 또는 전화로 안내합니다.
+- [창업반 (Startup Course)](https://khc901115.github.io/myof-studio/#groups): 공방 창업과 목공 브랜드 운영을 준비하는 분을 위한 심화 과정. 커리큘럼과 일정은 전화 상담(010-4429-6522)으로 안내합니다.
+- [주문제작 (Custom Woodwork)](https://khc901115.github.io/myof-studio/#groups): 도마·트레이·가구 등을 원하는 크기와 수종으로 제작. 각인·선물 상담 가능.
+- [기업·학교 단체 출강 (Corporate & School Workshops)](https://khc901115.github.io/myof-studio/#groups): 기업 워크숍, 학교·관공서 단체 수업, 공방 단체 체험을 인원·장소·품목에 맞춰 진행합니다. SK하이닉스, LG유플러스, 삼성SDI 등 기업과 초·중·고등학교, 주민센터·복지관·청소년·청년센터 등에 100회 이상 출강했습니다. 문의: 010-4429-6522.
+
+## 자주 묻는 질문 요약 (FAQ Summary)
+
+- **목공이 처음이어도 참여할 수 있나요?** 네. 초보자 환영이며, 강사가 기계 사용법과 작업 순서를 처음부터 안내하고 재료 손질부터 샌딩·마감까지 함께 완성합니다.
+- **수업 시간과 당일 수령이 가능한가요?** 종목에 따라 약 1.5~3시간(도마·타일 트레이·고재 트레이 약 2시간, 자작나무 스툴·무드등 약 2.5~3시간, 인센스 하우스 약 1.5~2시간, 티코스터 약 1.5시간). 완성작은 당일 가져갈 수 있습니다.
+- **이름 각인이 가능한가요?** 네. 레이저 각인과 우드버닝으로 이름·날짜·문구를 새길 수 있습니다. 도마·트레이 등 일부 품목은 현장에서 각인하며, 문구와 위치는 예약 시 알려 주세요.
+- **커플·데이트에 좋은가요?** 네. 2인 커플·데이트 수업이 인기이며, 도마·타일 트레이·티코스터(1.5~2시간 안팎)를 추천합니다. 서로의 이름을 새긴 커플 작품도 만들 수 있습니다.
+- **주차가 가능한가요?** 무료 주차가 가능하나 자리가 한정되어 있으니 방문 전 010-4429-6522로 문의해 주세요.
+- **단체 출강·기업·학교 수업을 하나요?** 네. 기업 워크숍과 학교·관공서 단체 출강을 운영합니다. 인원, 장소, 원하는 품목을 알려 주시면 맞춰서 진행합니다.
+- **예약은 어떻게 하나요?** 인포크 예약 페이지(https://link.inpock.co.kr/myof_studio)에서 날짜와 시간을 선택하거나 전화 010-4429-6522로 문의합니다. 매일 09:00~21:00 예약제로 운영합니다.
+- **정규반과 창업반의 차이는?** 정규반은 목공 기계·공구 기초부터 가구 제작까지 단계별 실전 클래스, 창업반은 공방 창업과 브랜드 운영을 준비하는 심화 과정입니다. 커리큘럼·일정은 인스타그램 @myof_daily 또는 전화로 안내합니다.
+
+전체 FAQ(한국어·English): https://khc901115.github.io/myof-studio/#faq
+
+## 공식 채널 (Official Channels)
+
+- [인포크 예약 (Inpock Booking)](https://link.inpock.co.kr/myof_studio): 원데이·정규 클래스 예약
+- [인스타그램 @myofstudio](https://www.instagram.com/myofstudio/): 원데이클래스 작품·일정 소식
+- [인스타그램 @myof_daily](https://www.instagram.com/myof_daily/): 정규반·창업반 수업 소식
+- [카카오맵 (Kakao Map)](https://place.map.kakao.com/2045508569): 위치·길찾기·리뷰
+- [네이버 블로그 (Naver Blog)](https://blog.naver.com/myof_studio): 수업 후기·출강 기록
+
+## 웹페이지 섹션 (Page Sections)
+
+- [공방 소개 About](https://khc901115.github.io/myof-studio/#about)
+- [원데이클래스 가격표 Classes & Prices](https://khc901115.github.io/myof-studio/#classes)
+- [작품 갤러리 Gallery](https://khc901115.github.io/myof-studio/#gallery)
+- [정규반·창업반·주문제작·단체 출강 Groups](https://khc901115.github.io/myof-studio/#groups)
+- [위치·오시는 길 Location](https://khc901115.github.io/myof-studio/#location)
+- [자주 묻는 질문 FAQ](https://khc901115.github.io/myof-studio/#faq)
+- [예약·공식 채널 Booking & Official Channels](https://khc901115.github.io/myof-studio/#links)
+
+## Optional
+
+- [사이트맵 (Sitemap)](https://khc901115.github.io/myof-studio/sitemap.xml)
+- [robots.txt](https://khc901115.github.io/myof-studio/robots.txt)

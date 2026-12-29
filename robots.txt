@@ -58,4 +58,7 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+# AI/LLM용 사이트 요약 (LLMs.txt)
+# LLMs: https://khc901115.github.io/myof-studio/llms.txt
+
 Sitemap: https://khc901115.github.io/myof-studio/sitemap.xml

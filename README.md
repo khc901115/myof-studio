@@ -10,6 +10,7 @@ myof_site/
 ├── index.html                 # 단일 페이지 (CSS·JS·JSON-LD 내장, 한·영 전환 토글, 모바일·데스크톱 반응형)
 ├── robots.txt                 # 모든 검색엔진·AI 크롤러 허용 + Sitemap 명시
 ├── sitemap.xml                # 사이트맵 (이미지 사이트맵 포함)
+├── llms.txt                   # AI 검색·LLM용 사이트 요약 (한·영 핵심 정보, 클래스 7종, FAQ 요약, 링크)
 ├── README.md                  # 이 문서
 └── assets/
     ├── board3-2-feed-20261216.png/.jpg   # 손잡이 원목 도마 · 월넛 (대표/히어로)
@@ -24,6 +25,12 @@ myof_site/
 - `.png` = `downloads/`에서 복사한 원본(1080×1350, 고화질).
 - `.jpg` = 페이지에서 실제로 불러오는 웹 최적화본(900×1125, 품질 84, progressive). 원본 대비 총 용량 약 8MB → 0.6MB.
 - 페이지 안 이미지 경로는 모두 상대경로 `./assets/...` 입니다.
+
+## llms.txt (2026-12-29 추가)
+
+- `https://khc901115.github.io/myof-studio/llms.txt` — llmstxt.org 형식의 AI/LLM 안내 파일. H1 제목, 한·영 요약, 기본 정보(주소·좌표·영업시간·전화·예약), 원데이클래스 7종(가격·소요시간), 정규반·창업반·주문제작·단체 출강, FAQ 8문항 요약, 공식 채널·섹션 앵커 링크를 담았습니다.
+- `robots.txt` 주석에 llms.txt 주소를 안내합니다. `sitemap.xml`에는 넣지 않았습니다(사이트맵은 검색 색인용 HTML 페이지 목록이고, llms.txt는 AI 안내 파일).
+- 가격·소요시간·영업시간이 바뀌면 `index.html`과 함께 `llms.txt`도 고쳐 주세요.
 
 ## 페이지에 담긴 내용
 
