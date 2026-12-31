@@ -3,6 +3,22 @@
 서울 광진구 건대입구역 1번 출구 도보 5분, 마이오브공방(MYOF Studio)의 공식 1페이지 웹사이트입니다.
 외부 의존성(폰트·CDN·프레임워크·스크립트) 없이 단일 HTML 파일로 동작합니다.
 
+## 2026-12-31 2차 개편 — SEO·GEO·문의전환(CRO) 풀업그레이드
+
+- **구조화 데이터(JSON-LD) 4블록** (`json.loads` 문법 검증 통과: LocalBusiness · FAQPage · WebSite · BreadcrumbList)
+  - `LocalBusiness`: `sameAs`(Instagram 2개·카카오톡 채널 `pf.kakao.com/_nAViG`·카카오맵·네이버 블로그·인포크), `areaServed`(광진구·성동구·송파구·강남구·서울·경기·인천·대한민국), `contactPoint`(전화 `+82-10-4429-6522`, `availableLanguage: ["Korean","Japanese"]`), `priceRange: "₩40,000–₩110,000"`, `currenciesAccepted: "KRW"`, `knowsLanguage: ["ko","ja"]`.
+  - `hasOfferCatalog` → `OfferCatalog`(7개 `Offer` + `Offer`별 `priceSpecification`·`itemOffered` `["Course","Service"]` + `hasCourseInstance`(courseMode Onsite, courseWorkload ISO 8601 — 도마·타일 트레이·고재 트레이 `PT2H`, 스툴·무드등 `PT3H`, 인센스 하우스 `PT2H`, 티코스터 `PT1H30M`)).
+  - `WebSite`(publisher·about → `#business`) · `BreadcrumbList`(홈 → 원데이클래스 → 정규반·단체 출강 → 오시는 길 → FAQ).
+  - `paymentAccepted`는 검증된 결제수단 정보가 없어 넣지 않았습니다. Foursquare는 공개 URL 확인 불가로 `sameAs`에서 제외했습니다.
+- **`llms-full.txt` 신설** (약 21KB): 공방 개요(KR/JP), 대표 강점, 원데이 7종 전체 스펙표(가격·시간·추천 대상·무드등 차별화), 정규반·창업반·주문제작, 단체 출강 160건+ 실적·단체 견적 사례·예산·문의 방법, 위치·주차·예약, FAQ 17문항 전문, 인용 시 주의사항. `llms.txt`·`robots.txt` 주석·`sitemap.xml`에서 연결합니다.
+- **문의 전환(CRO)**
+  - 주요 CTA에 UTM 부여(`utm_source=myof_site&utm_medium=web&utm_campaign=booking|kakao_channel|naver_blog|instagram&utm_content=헤더|히어로|가격표|채널|CTA|푸터|모바일바|b2b_helper`). `tel:`·`sms:`에는 UTM을 붙이지 않았습니다. 인포크·카카오톡 채널·네이버 블로그는 UTM 포함 200 응답, 페이지 내용 동일 확인.
+  - `#groups`에 **원클릭 단체·출강 문의 도우미** 추가: '문의 양식 복사' 버튼 → 희망 일정·지역·인원·품목·예산·기관명·연락처 7줄이 클립보드에 복사(한국어·日本語), 전화 / 문자(`sms:01044296522?body=` 본문 미리 채움, iOS는 `&body=`) / 카카오톡 채널 / 카카오톡 채널 링크로 바로 연결.
+  - **모바일(≤880px) 하단 고정 빠른 문의 바**(전화 / 예약 / 카카오톡) — 슬림 56px, 데스크톱 숨김, 본문 하단 여백·토스트 위치 보정으로 겹침 없음.
+  - 채널 그리드에 **카카오톡 채널** 카드 추가(6개 → 3열), 푸터 공식 채널에 카카오톡 채널 링크 추가.
+  - **원목 무드등 카드 문구 보강**: 원목 소재·손마감 조명·문구/이모티콘/그림 각인·약 2.5~3시간 완성 (과장 없이 실제 강점 중심).
+- **검증**: JSON-LD 4블록 파싱 통과, HTML 태그 균형 오류 0, CSS 중괄호 283/283, ko/ja 스팬 192/192, `.en` 잔여 0, 라이브 HTTP 200(6종 URL), IndexNow 재제출 200, 데스크톱(1920)·모바일(390px) 한국어·日本語 화면 가로 스크롤 0·고정 바 겹침 없음 확인.
+
 ## 2026-12-31 개편 — 한국어·日本語(日本語対応OK) 전환
 
 - **언어 구성**: 기존 `한국어 / EN(English)` 토글을 **`한국어 / 日本語` 토글**(`html lang="ko"` / `lang="ja"`)로 전면 교체했습니다. 영문 번역 스팬(`.en` 169개 + 가격 단위 7개)을 자연스러운 일본어(`.ja` 176개)로 바꿨습니다.
@@ -26,6 +42,7 @@ myof_site/
 ├── robots.txt                 # 모든 검색엔진·AI 크롤러 허용 + Sitemap 명시
 ├── sitemap.xml                # 사이트맵 (이미지 사이트맵 포함)
 ├── llms.txt                   # AI 검색·LLM용 사이트 요약 (한국어·日本語 핵심 정보, 클래스 7종, FAQ 요약, 링크)
+├── llms-full.txt              # AI 검색·LLM용 전체 상세 안내 (7종 스펙·무드등 차별화·단체 출강 실적/견적/문의·FAQ 17문항 전문)
 ├── google6f782ffa38829d2f.html # Google Search Console 소유권 확인 파일 (보존)
 ├── README.md                  # 이 문서
 └── assets/

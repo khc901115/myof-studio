@@ -43,7 +43,12 @@
   "@type": "LocalBusiness",
   "@id": "https://khc901115.github.io/myof-studio/#business",
   "name": "마이오브공방",
-  "alternateName": ["MYOF Studio", "MYOF Wood Studio", "마이오브 목공방", "마이오브"],
+  "alternateName": [
+    "MYOF Studio",
+    "MYOF Wood Studio",
+    "마이오브 목공방",
+    "마이오브"
+  ],
   "description": "서울 광진구 건대입구역 1번 출구에서 도보 5분 거리에 있는 목공방. 일본 아이치현(愛知県)에서 정통 동양 목공을 배운 대표가 운영하며, 체계화된 문구·이모티콘·그림 각인 시스템을 갖추고 있습니다. 원목 도마, 원목 타일 트레이, 자작나무 스툴, 원목 무드등 등 원데이클래스 7종과 정규반·창업반, 주문제작, 기업·학교 단체 출강을 운영합니다. 수업은 한국어·일본어로 진행합니다(日本語対応OK). 2022년부터 누적 160건+ 출장·단체 강의를 진행했으며, 단일 회차 최대 81명, 서울·경기·인천 전 지역 출강과 공방 단체 방문이 가능합니다.",
   "url": "https://khc901115.github.io/myof-studio/",
   "telephone": "+82-10-4429-6522",
@@ -74,7 +79,15 @@
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
       "opens": "09:00",
       "closes": "21:00"
     }
@@ -82,15 +95,49 @@
   "sameAs": [
     "https://www.instagram.com/myofstudio/",
     "https://www.instagram.com/myof_daily/",
+    "https://pf.kakao.com/_nAViG",
     "https://place.map.kakao.com/2045508569",
     "https://blog.naver.com/myof_studio",
     "https://link.inpock.co.kr/myof_studio"
   ],
-  "areaServed": {
-    "@type": "City",
-    "name": "서울특별시"
-  },
-  "knowsLanguage": ["ko", "ja"],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "서울특별시"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "서울특별시 광진구"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "서울특별시 성동구"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "서울특별시 송파구"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "서울특별시 강남구"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "경기도"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "인천광역시"
+    },
+    {
+      "@type": "Country",
+      "name": "대한민국"
+    }
+  ],
+  "knowsLanguage": [
+    "ko",
+    "ja"
+  ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "원데이클래스",
@@ -105,11 +152,39 @@
         "url": "https://link.inpock.co.kr/myof_studio",
         "availability": "https://schema.org/InStock",
         "itemOffered": {
-          "@type": "Service",
+          "@type": [
+            "Course",
+            "Service"
+          ],
           "name": "원목 도마 만들기",
           "alternateName": "Wooden Cutting Board Class",
           "serviceType": "원데이클래스",
-          "provider": {"@id": "https://khc901115.github.io/myof-studio/#business"}
+          "provider": {
+            "@id": "https://khc901115.github.io/myof-studio/#business"
+          },
+          "inLanguage": [
+            "ko",
+            "ja"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "courseWorkload": "PT2H",
+              "name": "약 2시간",
+              "inLanguage": [
+                "ko",
+                "ja"
+              ]
+            }
+          ],
+          "description": "원목을 재단하고 다듬어 나만의 도마를 완성하는 원데이클래스 (약 2시간)"
+        },
+        "category": "원데이클래스",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "65000",
+          "priceCurrency": "KRW"
         }
       },
       {
@@ -122,11 +197,39 @@
         "url": "https://link.inpock.co.kr/myof_studio",
         "availability": "https://schema.org/InStock",
         "itemOffered": {
-          "@type": "Service",
+          "@type": [
+            "Course",
+            "Service"
+          ],
           "name": "원목 타일 트레이 만들기",
           "alternateName": "Wooden Tile Tray Class",
           "serviceType": "원데이클래스",
-          "provider": {"@id": "https://khc901115.github.io/myof-studio/#business"}
+          "provider": {
+            "@id": "https://khc901115.github.io/myof-studio/#business"
+          },
+          "inLanguage": [
+            "ko",
+            "ja"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "courseWorkload": "PT2H",
+              "name": "약 2시간",
+              "inLanguage": [
+                "ko",
+                "ja"
+              ]
+            }
+          ],
+          "description": "좋아하는 색과 패턴으로 타일 트레이를 완성하는 원데이클래스 (약 2시간)"
+        },
+        "category": "원데이클래스",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW"
         }
       },
       {
@@ -139,28 +242,84 @@
         "url": "https://link.inpock.co.kr/myof_studio",
         "availability": "https://schema.org/InStock",
         "itemOffered": {
-          "@type": "Service",
+          "@type": [
+            "Course",
+            "Service"
+          ],
           "name": "자작나무 스툴 만들기",
           "alternateName": "Birch Stool Class",
           "serviceType": "원데이클래스",
-          "provider": {"@id": "https://khc901115.github.io/myof-studio/#business"}
+          "provider": {
+            "@id": "https://khc901115.github.io/myof-studio/#business"
+          },
+          "inLanguage": [
+            "ko",
+            "ja"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "courseWorkload": "PT3H",
+              "name": "약 2.5~3시간",
+              "inLanguage": [
+                "ko",
+                "ja"
+              ]
+            }
+          ],
+          "description": "자작나무 원목을 다듬고 조립해 튼튼한 스툴을 완성하는 원데이클래스 (약 2.5~3시간)"
+        },
+        "category": "원데이클래스",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "90000",
+          "priceCurrency": "KRW"
         }
       },
       {
         "@type": "Offer",
         "position": 4,
         "name": "원목 무드등 만들기 원데이클래스",
-        "description": "원목과 빛을 조합해 따뜻한 무드등을 만드는 원데이클래스 (약 2.5~3시간)",
+        "description": "원목 소재에 손마감 조명을 더하고 문구·이모티콘·그림 각인으로 이름을 새기는 원데이클래스 (약 2.5~3시간)",
         "price": "110000",
         "priceCurrency": "KRW",
         "url": "https://link.inpock.co.kr/myof_studio",
         "availability": "https://schema.org/InStock",
         "itemOffered": {
-          "@type": "Service",
+          "@type": [
+            "Course",
+            "Service"
+          ],
           "name": "원목 무드등 만들기",
           "alternateName": "Wooden Mood Lamp Class",
           "serviceType": "원데이클래스",
-          "provider": {"@id": "https://khc901115.github.io/myof-studio/#business"}
+          "provider": {
+            "@id": "https://khc901115.github.io/myof-studio/#business"
+          },
+          "inLanguage": [
+            "ko",
+            "ja"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "courseWorkload": "PT3H",
+              "name": "약 2.5~3시간",
+              "inLanguage": [
+                "ko",
+                "ja"
+              ]
+            }
+          ],
+          "description": "원목 소재·손마감 조명·문구·이모티콘·그림 각인으로 완성하는 무드등 (약 2.5~3시간)"
+        },
+        "category": "원데이클래스",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "110000",
+          "priceCurrency": "KRW"
         }
       },
       {
@@ -173,11 +332,39 @@
         "url": "https://link.inpock.co.kr/myof_studio",
         "availability": "https://schema.org/InStock",
         "itemOffered": {
-          "@type": "Service",
+          "@type": [
+            "Course",
+            "Service"
+          ],
           "name": "원목 인센스 하우스",
           "alternateName": "Wooden Incense House Class",
           "serviceType": "원데이클래스",
-          "provider": {"@id": "https://khc901115.github.io/myof-studio/#business"}
+          "provider": {
+            "@id": "https://khc901115.github.io/myof-studio/#business"
+          },
+          "inLanguage": [
+            "ko",
+            "ja"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "courseWorkload": "PT2H",
+              "name": "약 1.5~2시간",
+              "inLanguage": [
+                "ko",
+                "ja"
+              ]
+            }
+          ],
+          "description": "향이 머무는 작은 원목 인센스 하우스를 만드는 원데이클래스 (약 1.5~2시간)"
+        },
+        "category": "원데이클래스",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "55000",
+          "priceCurrency": "KRW"
         }
       },
       {
@@ -190,11 +377,39 @@
         "url": "https://link.inpock.co.kr/myof_studio",
         "availability": "https://schema.org/InStock",
         "itemOffered": {
-          "@type": "Service",
+          "@type": [
+            "Course",
+            "Service"
+          ],
           "name": "우드 자개 티코스터",
           "alternateName": "Wood & Mother-of-Pearl Coaster Class",
           "serviceType": "원데이클래스",
-          "provider": {"@id": "https://khc901115.github.io/myof-studio/#business"}
+          "provider": {
+            "@id": "https://khc901115.github.io/myof-studio/#business"
+          },
+          "inLanguage": [
+            "ko",
+            "ja"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "courseWorkload": "PT1H30M",
+              "name": "약 1.5시간",
+              "inLanguage": [
+                "ko",
+                "ja"
+              ]
+            }
+          ],
+          "description": "원목 위에 자개를 올려 은은한 티코스터를 만드는 원데이클래스 (약 1.5시간)"
+        },
+        "category": "원데이클래스",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "40000",
+          "priceCurrency": "KRW"
         }
       },
       {
@@ -207,14 +422,43 @@
         "url": "https://link.inpock.co.kr/myof_studio",
         "availability": "https://schema.org/InStock",
         "itemOffered": {
-          "@type": "Service",
+          "@type": [
+            "Course",
+            "Service"
+          ],
           "name": "리얼 고재 트레이",
           "alternateName": "Reclaimed Wood Tray Class",
           "serviceType": "원데이클래스",
-          "provider": {"@id": "https://khc901115.github.io/myof-studio/#business"}
+          "provider": {
+            "@id": "https://khc901115.github.io/myof-studio/#business"
+          },
+          "inLanguage": [
+            "ko",
+            "ja"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "courseWorkload": "PT2H",
+              "name": "약 2시간",
+              "inLanguage": [
+                "ko",
+                "ja"
+              ]
+            }
+          ],
+          "description": "시간의 흔적이 남은 고재로 빈티지 트레이를 만드는 원데이클래스 (약 2시간)"
+        },
+        "category": "원데이클래스",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW"
         }
       }
-    ]
+    ],
+    "numberOfItems": 7
   },
   "potentialAction": {
     "@type": "ReserveAction",
@@ -227,7 +471,29 @@
         "http://schema.org/MobileWebPlatform"
       ]
     }
-  }
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "reservations",
+      "telephone": "+82-10-4429-6522",
+      "availableLanguage": [
+        "Korean",
+        "Japanese"
+      ],
+      "areaServed": "KR"
+    },
+    {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "telephone": "+82-10-4429-6522",
+      "availableLanguage": [
+        "Korean",
+        "Japanese"
+      ],
+      "areaServed": "KR"
+    }
+  ]
 }
 </script>
 
@@ -374,6 +640,77 @@
         "@type": "Answer",
         "text": "はい。韓国語と日本語でレッスンを行っています（日本語対応OK）。"
       }
+    }
+  ]
+}
+</script>
+
+<!-- Structured data: WebSite -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://khc901115.github.io/myof-studio/#website",
+  "url": "https://khc901115.github.io/myof-studio/",
+  "name": "마이오브공방 MYOF Studio",
+  "alternateName": [
+    "마이오브공방",
+    "MYOF Studio",
+    "MYOF Wood Studio"
+  ],
+  "description": "서울 광진구 건대입구역 1번 출구 도보 5분 거리의 목공방 마이오브공방 공식 웹페이지. 원데이클래스 7종, 정규반·창업반, 주문제작, 기업·학교 단체 출강 안내(한국어·日本語).",
+  "inLanguage": [
+    "ko",
+    "ja"
+  ],
+  "publisher": {
+    "@id": "https://khc901115.github.io/myof-studio/#business"
+  },
+  "about": {
+    "@id": "https://khc901115.github.io/myof-studio/#business"
+  },
+  "copyrightHolder": {
+    "@id": "https://khc901115.github.io/myof-studio/#business"
+  }
+}
+</script>
+
+<!-- Structured data: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://khc901115.github.io/myof-studio/#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "마이오브공방 홈",
+      "item": "https://khc901115.github.io/myof-studio/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "원데이클래스 가격표",
+      "item": "https://khc901115.github.io/myof-studio/#classes"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "정규반·창업반·단체 출강",
+      "item": "https://khc901115.github.io/myof-studio/#groups"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "위치·오시는 길",
+      "item": "https://khc901115.github.io/myof-studio/#location"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "자주 묻는 질문",
+      "item": "https://khc901115.github.io/myof-studio/#faq"
     }
   ]
 }
@@ -584,7 +921,7 @@
   .map-pin .pin-ico svg{width:20px;height:20px}
 
   /* ---------- Channels ---------- */
-  .channels-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .channels-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   .channel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s}
   .channel:hover{transform:translateY(-4px);border-color:var(--line-strong);box-shadow:var(--shadow)}
   .ch-ico{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent-deep);margin-bottom:4px}
@@ -632,6 +969,25 @@
   .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--dark);color:var(--cream);padding:12px 20px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300}
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
+  /* ---------- B2B inquiry helper ---------- */
+  .b2b-helper{margin-top:18px;background:linear-gradient(135deg,#fffdf8 0%,#fbf4e8 100%);border:1px solid var(--line-strong);border-radius:var(--radius);padding:28px 30px;box-shadow:var(--shadow-sm);display:grid;grid-template-columns:.92fr 1.08fr;gap:28px;align-items:center}
+  .b2b-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--accent);margin-bottom:8px}
+  .b2b-kicker::before{content:"";width:18px;height:2px;background:var(--accent);border-radius:2px}
+  .b2b-copy h3{font-size:21px;font-weight:800;letter-spacing:-0.03em;line-height:1.42}
+  .b2b-copy h3 .ja{font-family:var(--font);font-weight:800;letter-spacing:-0.02em}
+  .b2b-desc{margin-top:10px;font-size:14.5px;color:var(--muted);line-height:1.7}
+  .b2b-desc strong{color:var(--accent-deep);font-weight:800}
+  .b2b-hint{margin-top:10px;font-size:12.5px;color:var(--muted);line-height:1.65}
+  .b2b-panel{display:flex;flex-direction:column;gap:14px;min-width:0}
+  .b2b-form{margin:0;background:var(--paper);border:1px dashed var(--line-strong);border-radius:var(--radius-sm);padding:16px 18px;font-family:var(--font);font-size:13.5px;line-height:1.75;color:#3a2f27;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+  html[lang="ja"] .b2b-form{word-break:normal;line-break:strict}
+  .b2b-actions{display:flex;flex-wrap:wrap;gap:10px}
+  .b2b-actions .btn{font-size:14.5px;padding:11px 18px}
+  .b2b-actions .btn svg{width:16px;height:16px}
+
+  /* ---------- Mobile quick contact bar ---------- */
+  .quick-bar{display:none}
+
   /* ---------- Responsive ---------- */
   @media (max-width:1020px){
     .nav{gap:0}
@@ -661,6 +1017,13 @@
     .footer-brand{grid-column:1/-1}
     .group-stats{grid-template-columns:repeat(2,1fr)}
     .group-info{grid-template-columns:1fr}
+    .b2b-helper{grid-template-columns:1fr;gap:18px;padding:24px 22px}
+    body{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px))}
+    .quick-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:150;background:rgba(255,253,248,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line-strong);box-shadow:0 -6px 20px rgba(60,40,20,.12);padding:6px 10px calc(6px + env(safe-area-inset-bottom,0px))}
+    .quick-item{display:flex;align-items:center;justify-content:center;gap:6px;height:44px;border-radius:999px;font-size:13.5px;font-weight:800;letter-spacing:-0.02em;white-space:nowrap;background:var(--accent-soft);color:var(--accent-deep)}
+    .quick-item svg{width:16px;height:16px;flex:none}
+    .quick-primary{background:var(--accent);color:#fff;box-shadow:0 4px 12px rgba(154,86,39,.28)}
+    .toast{bottom:calc(78px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 28px);text-align:center;line-height:1.45}
   }
   @media (max-width:620px){
     body{font-size:16px}
@@ -690,12 +1053,17 @@
     .faq-a{padding:0 18px 20px 18px}
     details.faq summary{padding:18px 18px}
     .price-note{flex-direction:column;align-items:flex-start}
+    .b2b-helper{padding:22px 18px}
+    .b2b-copy h3{font-size:19px}
+    .b2b-form{padding:14px 14px;font-size:13px}
+    .b2b-actions .btn{flex:1 1 auto}
+    .quick-item{font-size:13px;gap:5px}
   }
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
   }
   @media print{
-    .site-header,.hero-cta,.cta-band,.toast{display:none !important}
+    .site-header,.hero-cta,.cta-band,.toast,.quick-bar{display:none !important}
     body{background:#fff}
   }
 </style>
@@ -727,7 +1095,7 @@
       <button id="lang-toggle" class="lang-btn" type="button" aria-label="일본어로 보기 (日本語)" aria-pressed="false">
         <span class="ko">日本語</span><span class="ja">한국어</span>
       </button>
-      <a class="btn btn-sm btn-primary header-cta" href="https://link.inpock.co.kr/myof_studio" target="_blank" rel="noopener">
+      <a class="btn btn-sm btn-primary header-cta" href="https://link.inpock.co.kr/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=booking&amp;utm_content=header" target="_blank" rel="noopener">
         <span class="ko">예약하기</span><span class="ja">予約する</span>
       </a>
       <button class="menu-btn" id="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav">
@@ -768,7 +1136,7 @@
           <span class="chip"><span class="ko">한국어·일본어 진행 (日本語対応OK)</span><span class="ja">日本語対応OK（韓国語・日本語）</span></span>
         </div>
         <div class="hero-cta">
-          <a class="btn btn-lg btn-primary" href="https://link.inpock.co.kr/myof_studio" target="_blank" rel="noopener">
+          <a class="btn btn-lg btn-primary" href="https://link.inpock.co.kr/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=booking&amp;utm_content=hero" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
             <span class="ko">클래스 예약하기</span><span class="ja">クラスを予約する</span>
           </a>
@@ -924,7 +1292,7 @@
         <article class="price-card">
           <div class="price-top"><span class="price-num">04</span><span class="price-time"><span class="ko">약 2.5~3시간</span><span class="ja">約2.5〜3時間</span></span></div>
           <h3><span class="ko">원목 무드등 만들기</span><span class="ja">木のムードライトづくり</span></h3>
-          <p class="desc"><span class="ko">원목과 빛을 조합해 따뜻한 분위기의 무드등을 만듭니다.</span><span class="ja">木と光を組み合わせて、あたたかなムードライトをつくります。</span></p>
+          <p class="desc"><span class="ko">원목 소재에 손마감 조명을 더하고 문구·이모티콘·그림 각인으로 이름을 새겨, 약 2.5~3시간 동안 직접 완성하는 무드등입니다.</span><span class="ja">無垢材の木に手仕上げの照明を組み合わせ、文字・絵文字・イラストの刻印で名前を刻むムードライト。約2.5〜3時間かけてご自身の手で仕上げます。</span></p>
           <div class="price-row"><span class="price">110,000<span class="price-unit">원</span></span><span class="price-unit ja">1名あたり</span></div>
         </article>
 
@@ -956,7 +1324,7 @@
           <span class="ja">すべてのクラスは予約制です。日程と空き状況は予約ページまたはお電話でご確認ください。韓国語・日本語でレッスンを行います（日本語対応OK）。</span>
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="https://link.inpock.co.kr/myof_studio" target="_blank" rel="noopener"><span class="ko">인포크에서 예약하기</span><span class="ja">Inpockで予約する</span></a>
+          <a class="btn btn-primary" href="https://link.inpock.co.kr/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=booking&amp;utm_content=prices" target="_blank" rel="noopener"><span class="ko">인포크에서 예약하기</span><span class="ja">Inpockで予約する</span></a>
           <a class="btn btn-ghost" href="tel:01044296522"><span class="ko">전화 문의 010-4429-6522</span><span class="ja">電話で問い合わせ 010-4429-6522</span></a>
         </div>
       </div>
@@ -1023,7 +1391,7 @@
           <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6.5A2.5 2.5 0 0 1 4 19.5Z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H19"/></svg></div>
           <h3><span class="ko">정규반</span><span class="ja">定期コース</span></h3>
           <p><span class="ko">목공 기계와 공구의 기초부터 가구 제작까지 단계별로 배우는 실전 클래스입니다.</span><span class="ja">木工機械と道具の基礎から家具づくりまで、段階的に学ぶ実践クラスです。</span></p>
-          <a class="inline" href="https://www.instagram.com/myof_daily/" target="_blank" rel="noopener"><span class="ko">@myof_daily에서 일정 보기 →</span><span class="ja">@myof_dailyで日程を見る →</span></a>
+          <a class="inline" href="https://www.instagram.com/myof_daily/?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=instagram&amp;utm_content=service_regular" target="_blank" rel="noopener"><span class="ko">@myof_daily에서 일정 보기 →</span><span class="ja">@myof_dailyで日程を見る →</span></a>
         </article>
 
         <article class="service-card">
@@ -1037,7 +1405,7 @@
           <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5 18.5 9.5 8 20H4v-4L14.5 5.5Z"/><path d="m12 8 4 4"/><path d="M19 3l2 2M17 5l2 2"/></svg></div>
           <h3><span class="ko">주문제작</span><span class="ja">オーダーメイド</span></h3>
           <p><span class="ko">도마·트레이·가구 등 원하는 크기와 수종으로 주문제작합니다. 각인과 선물 상담도 환영합니다.</span><span class="ja">まな板・トレー・家具などを、ご希望のサイズと樹種でおつくりします。刻印やギフトのご相談も歓迎です。</span></p>
-          <a class="inline" href="https://link.inpock.co.kr/myof_studio" target="_blank" rel="noopener"><span class="ko">예약·문의 페이지 →</span><span class="ja">予約・お問い合わせページ →</span></a>
+          <a class="inline" href="https://link.inpock.co.kr/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=booking&amp;utm_content=service_custom" target="_blank" rel="noopener"><span class="ko">예약·문의 페이지 →</span><span class="ja">予約・お問い合わせページ →</span></a>
         </article>
 
         <article class="service-card">
@@ -1095,6 +1463,61 @@
         <div>
           <h4><span class="ko">출강 권역</span><span class="ja">出張エリア</span></h4>
           <p><span class="ko">서울·경기·인천 전 지역 출강, 건대입구역 공방 단체 방문도 가능</span><span class="ja">ソウル・京畿・仁川の全域に出張します。建大入口駅近くの工房での団体受入も可能です</span></p>
+        </div>
+      </div>
+
+      <!-- 원클릭 B2B·단체 출강 문의 도우미 -->
+      <div class="b2b-helper" id="b2b-inquiry">
+        <div class="b2b-copy">
+          <p class="b2b-kicker"><span class="ko">단체·출강 원클릭 문의</span><span class="ja">団体・出張ワンクリックお問い合わせ</span></p>
+          <h3>
+            <span class="ko">문의 양식 한 번 복사해서 전화·문자·카카오톡으로 바로 보내세요</span>
+            <span class="ja">フォームをワンクリックでコピーし、電話・SMS・KakaoTalkでそのままご送信ください</span>
+          </h3>
+          <p class="b2b-desc">
+            <span class="ko"><strong>문의 양식 복사</strong>를 누르면 희망 일정·지역·인원·품목·예산 다섯 가지가 클립보드에 복사됩니다. 문자나 카카오톡 채널 대화창에 붙여넣어 보내 주시면 프로그램안과 견적서를 보내드립니다.</span>
+            <span class="ja"><strong>お問い合わせフォームをコピー</strong>を押すと、ご希望日時・地域・人数・作品・予算の5項目がクリップボードにコピーされます。SMSまたはKakaoTalkチャンネルのトークに貼り付けて送信してください。プログラム案とお見積書をお送りします。</span>
+          </p>
+          <p class="b2b-hint">
+            <span class="ko">전화 상담도 환영합니다. 인원·장소·예산에 맞춰 품목과 프로그램을 조정해 드립니다.</span>
+            <span class="ja">お電話でのご相談も歓迎します。人数・場所・ご予算に合わせて作品とプログラムを調整いたします。</span>
+          </p>
+        </div>
+        <div class="b2b-panel">
+          <pre class="b2b-form ko" id="b2b-form-ko">[단체 출강 문의] 마이오브공방
+· 희망 일정: 
+· 지역/장소: 
+· 인원: 
+· 희망 품목: (도마 / 타일 트레이 / 자작나무 스툴 / 무드등 / 인센스 하우스 / 자개 티코스터 / 고재 트레이 / 가구·수납 중)
+· 예산: 
+· 기관·단체명: 
+· 연락처: </pre>
+          <pre class="b2b-form ja" id="b2b-form-ja">【団体・出張のお問い合わせ】MYOF Studio
+・ご希望日時: 
+・地域／場所: 
+・人数: 
+・ご希望の作品: （まな板 / タイルトレー / 白樺のスツール / ムードライト / インセンスハウス / 螺鈿のティーコースター / 古材のトレー / 家具・収納 より）
+・ご予算: 
+・団体名: 
+・ご連絡先: </pre>
+          <div class="b2b-actions">
+            <button class="btn btn-primary" id="copy-b2b" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <span class="ko">문의 양식 복사</span><span class="ja">お問い合わせフォームをコピー</span>
+            </button>
+            <a class="btn btn-dark" href="tel:01044296522">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+              <span class="ko">전화 010-4429-6522</span><span class="ja">電話 010-4429-6522</span>
+            </a>
+            <a class="btn btn-ghost" id="b2b-sms" href="sms:01044296522">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.9 8.9 0 0 1-3.6-.8L4 20l1.1-3.8A8 8 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3.2 8.4 8.4 0 0 1 21 11.5Z"/></svg>
+              <span class="ko">문자로 보내기</span><span class="ja">SMSで送る</span>
+            </a>
+            <a class="btn btn-ghost" href="https://pf.kakao.com/_nAViG?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=kakao_channel&amp;utm_content=b2b_helper" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.9 8.9 0 0 1-3.6-.8L4 20l1.1-3.8A8 8 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3.2 8.4 8.4 0 0 1 21 11.5Z"/></svg>
+              <span class="ko">카카오톡 채널</span><span class="ja">KakaoTalkチャンネル</span>
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -1212,19 +1635,25 @@
       </div>
 
       <div class="channels-grid">
-        <a class="channel" href="https://link.inpock.co.kr/myof_studio" target="_blank" rel="noopener">
+        <a class="channel" href="https://link.inpock.co.kr/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=booking&amp;utm_content=channels" target="_blank" rel="noopener">
           <span class="ch-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15h3M8 18h6"/></svg></span>
           <h3><span class="ko">클래스 예약</span><span class="ja">クラスの予約</span></h3>
           <p><span class="ko">인포크 링크에서 원데이·정규 클래스 예약</span><span class="ja">Inpockリンクでワンデー・定期クラスを予約</span></p>
           <span class="go">link.inpock.co.kr/myof_studio →</span>
         </a>
-        <a class="channel" href="https://www.instagram.com/myofstudio/" target="_blank" rel="noopener">
+        <a class="channel" href="https://pf.kakao.com/_nAViG?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=kakao_channel&amp;utm_content=channels" target="_blank" rel="noopener">
+          <span class="ch-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.9 8.9 0 0 1-3.6-.8L4 20l1.1-3.8A8 8 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3.2 8.4 8.4 0 0 1 21 11.5Z"/></svg></span>
+          <h3><span class="ko">카카오톡 채널</span><span class="ja">KakaoTalkチャンネル</span></h3>
+          <p><span class="ko">1:1 문의·예약 상담·새 소식</span><span class="ja">1:1のお問い合わせ・予約相談・お知らせ</span></p>
+          <span class="go">pf.kakao.com/_nAViG →</span>
+        </a>
+        <a class="channel" href="https://www.instagram.com/myofstudio/?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=instagram&amp;utm_content=channels" target="_blank" rel="noopener">
           <span class="ch-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></span>
           <h3><span class="ko">인스타그램 · 원데이</span><span class="ja">Instagram・ワンデー</span></h3>
           <p><span class="ko">원데이클래스 작품·일정 소식</span><span class="ja">ワンデークラスの作品・日程のお知らせ</span></p>
           <span class="go">@myofstudio →</span>
         </a>
-        <a class="channel" href="https://www.instagram.com/myof_daily/" target="_blank" rel="noopener">
+        <a class="channel" href="https://www.instagram.com/myof_daily/?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=instagram&amp;utm_content=channels" target="_blank" rel="noopener">
           <span class="ch-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></span>
           <h3><span class="ko">인스타그램 · 정규반</span><span class="ja">Instagram・定期コース</span></h3>
           <p><span class="ko">정규반·창업반 수업 소식</span><span class="ja">定期コース・起業コースのお知らせ</span></p>
@@ -1236,7 +1665,7 @@
           <p><span class="ko">위치·길찾기·리뷰 보기</span><span class="ja">場所・道順・口コミを見る</span></p>
           <span class="go">place.map.kakao.com/2045508569 →</span>
         </a>
-        <a class="channel" href="https://blog.naver.com/myof_studio" target="_blank" rel="noopener">
+        <a class="channel" href="https://blog.naver.com/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=naver_blog&amp;utm_content=channels" target="_blank" rel="noopener">
           <span class="ch-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="M8 16V8l8 8V8"/></svg></span>
           <h3><span class="ko">네이버 블로그</span><span class="ja">Naverブログ</span></h3>
           <p><span class="ko">수업 후기·출강 기록</span><span class="ja">レッスンの感想・出張記録</span></p>
@@ -1372,7 +1801,7 @@
         <p><span class="ko">건대입구역 1번 출구 도보 5분 · 매일 09:00~21:00 예약제 · 무료 주차 가능(사전 문의) · 한국어·일본어 진행(日本語対応OK)</span><span class="ja"><span style="white-space:nowrap">建大入口駅1番出口から徒歩5分</span>・<span style="white-space:nowrap">毎日 09:00〜21:00（予約制）</span>・<span style="white-space:nowrap">無料駐車場あり（事前相談）</span></span></p>
       </div>
       <div class="cta-actions">
-        <a class="btn btn-lg btn-primary" href="https://link.inpock.co.kr/myof_studio" target="_blank" rel="noopener"><span class="ko">클래스 예약하기</span><span class="ja">クラスを予約する</span></a>
+        <a class="btn btn-lg btn-primary" href="https://link.inpock.co.kr/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=booking&amp;utm_content=cta_band" target="_blank" rel="noopener"><span class="ko">클래스 예약하기</span><span class="ja">クラスを予約する</span></a>
         <a class="btn btn-lg btn-ghost" href="tel:01044296522"><span class="ko">010-4429-6522 전화</span><span class="ja">010-4429-6522 に電話</span></a>
       </div>
     </div>
@@ -1409,11 +1838,12 @@
       <div class="footer-col">
         <h4><span class="ko">공식 채널</span><span class="ja">公式チャンネル</span></h4>
         <ul>
-          <li><a href="https://link.inpock.co.kr/myof_studio" target="_blank" rel="noopener"><span class="ko">클래스 예약 (인포크)</span><span class="ja">クラス予約（Inpock）</span></a></li>
-          <li><a href="https://www.instagram.com/myofstudio/" target="_blank" rel="noopener">Instagram @myofstudio</a></li>
-          <li><a href="https://www.instagram.com/myof_daily/" target="_blank" rel="noopener">Instagram @myof_daily</a></li>
+          <li><a href="https://link.inpock.co.kr/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=booking&amp;utm_content=footer" target="_blank" rel="noopener"><span class="ko">클래스 예약 (인포크)</span><span class="ja">クラス予約（Inpock）</span></a></li>
+          <li><a href="https://pf.kakao.com/_nAViG?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=kakao_channel&amp;utm_content=footer" target="_blank" rel="noopener"><span class="ko">카카오톡 채널</span><span class="ja">KakaoTalkチャンネル</span></a></li>
+          <li><a href="https://www.instagram.com/myofstudio/?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=instagram&amp;utm_content=footer" target="_blank" rel="noopener">Instagram @myofstudio</a></li>
+          <li><a href="https://www.instagram.com/myof_daily/?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=instagram&amp;utm_content=footer" target="_blank" rel="noopener">Instagram @myof_daily</a></li>
           <li><a href="https://place.map.kakao.com/2045508569" target="_blank" rel="noopener"><span class="ko">카카오맵</span><span class="ja">Kakaoマップ</span></a></li>
-          <li><a href="https://blog.naver.com/myof_studio" target="_blank" rel="noopener"><span class="ko">네이버 블로그</span><span class="ja">Naverブログ</span></a></li>
+          <li><a href="https://blog.naver.com/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=naver_blog&amp;utm_content=footer" target="_blank" rel="noopener"><span class="ko">네이버 블로그</span><span class="ja">Naverブログ</span></a></li>
         </ul>
       </div>
     </div>
@@ -1423,6 +1853,22 @@
     </div>
   </div>
 </footer>
+
+<!-- ============ MOBILE QUICK CONTACT BAR ============ -->
+<nav class="quick-bar" aria-label="빠른 문의">
+  <a class="quick-item" href="tel:01044296522">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+    <span class="ko">전화</span><span class="ja">電話</span>
+  </a>
+  <a class="quick-item quick-primary" href="https://link.inpock.co.kr/myof_studio?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=booking&amp;utm_content=mobile_bar" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+    <span class="ko">예약</span><span class="ja">予約</span>
+  </a>
+  <a class="quick-item" href="https://pf.kakao.com/_nAViG?utm_source=myof_site&amp;utm_medium=web&amp;utm_campaign=kakao_channel&amp;utm_content=mobile_bar" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.9 8.9 0 0 1-3.6-.8L4 20l1.1-3.8A8 8 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3.2 8.4 8.4 0 0 1 21 11.5Z"/></svg>
+    <span class="ko">카카오톡</span><span class="ja">KakaoTalk</span>
+  </a>
+</nav>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1455,6 +1901,7 @@
       langBtn.setAttribute('aria-pressed', lang === 'ja' ? 'true' : 'false');
       langBtn.setAttribute('aria-label', lang === 'ja' ? '한국어로 보기' : '일본어로 보기 (日本語)');
     }
+    updateB2bLinks();
   }
 
   if (langBtn) {
@@ -1517,6 +1964,47 @@
       }
     });
   }
+
+  // B2B one-click inquiry form: copy + SMS prefill
+  function currentFormText() {
+    var lang = html.getAttribute('lang') === 'ja' ? 'ja' : 'ko';
+    var el = document.getElementById(lang === 'ja' ? 'b2b-form-ja' : 'b2b-form-ko');
+    return el ? el.textContent.replace(/\s+$/, '') : '';
+  }
+  function smsHref(text) {
+    var isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent || '');
+    return 'sms:01044296522' + (isIOS ? '&body=' : '?body=') + encodeURIComponent(text);
+  }
+  function updateB2bLinks() {
+    var sms = document.getElementById('b2b-sms');
+    if (sms) sms.setAttribute('href', smsHref(currentFormText()));
+  }
+  var copyB2b = document.getElementById('copy-b2b');
+  if (copyB2b) {
+    copyB2b.addEventListener('click', function () {
+      var lang = html.getAttribute('lang') === 'ja' ? 'ja' : 'ko';
+      var text = currentFormText();
+      var done = lang === 'ja' ? 'お問い合わせフォームをコピーしました。SMS・KakaoTalkに貼り付けて送信してください' : '문의 양식이 복사되었습니다. 문자·카카오톡에 붙여넣어 보내 주세요';
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (err) {}
+        document.body.removeChild(ta);
+        showToast(done);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { showToast(done); }, fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+  updateB2bLinks();
 
   // FAQ: keep one answer open at a time (optional, gentle)
   var faqs = document.querySelectorAll('details.faq');

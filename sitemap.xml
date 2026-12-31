@@ -32,4 +32,16 @@
       <image:title>스카이 손잡이 타일 트레이 (スカイブルーの持ち手付きタイルトレー)</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://khc901115.github.io/myof-studio/llms.txt</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://khc901115.github.io/myof-studio/llms-full.txt</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>

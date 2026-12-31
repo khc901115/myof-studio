@@ -5,9 +5,11 @@
 > 建大入口（コンデイック）駅1番出口から徒歩5分。愛知県で本格木工を学んだ代表が運営する「MYOF Studio」です。日本語対応OKで、オリジナル刻印入りのカッティングボード・トレイ・照明・スツールの一日体験（ワンデークラス）が楽しめます。ワンデークラス7種（40,000〜110,000ウォン、約1.5〜3時間）、定期コース・起業コース、オーダーメイド、企業・学校への出張ワークショップ（累計160件以上、1回最大81名）をご用意しています。
 
 - 공식 웹페이지 (한국어·日本語, 1페이지): https://khc901115.github.io/myof-studio/
+- 전체 상세 안내 (Full Reference): https://khc901115.github.io/myof-studio/llms-full.txt
 - 예약 페이지: https://link.inpock.co.kr/myof_studio
+- 카카오톡 채널: https://pf.kakao.com/_nAViG
 - 대표 전화: 010-4429-6522 (+82-10-4429-6522)
-- 기준일: 2026-12-16 (가격·소요시간·영업시간 기준) / 단체·출장 실적 2026-12-29 기준 / 언어·강점 2026-12-31 기준
+- 기준일: 2026-12-16 (가격·소요시간·영업시간 기준) / 단체·출장 실적 2026-12-29 기준 / 언어·강점·문의 안내 2026-12-31 기준
 
 ## 기본 정보 (Key Facts)
 
@@ -31,7 +33,7 @@
 1. [원목 도마 만들기 (木のまな板づくり)](https://khc901115.github.io/myof-studio/#classes) — 65,000원, 약 2시간. 원목을 재단하고 다듬어 도마를 완성합니다.
 2. [원목 타일 트레이 만들기 (タイルトレーづくり)](https://khc901115.github.io/myof-studio/#classes) — 70,000원, 약 2시간. 좋아하는 색과 패턴으로 타일 트레이를 완성합니다.
 3. [자작나무 스툴 만들기 (白樺のスツールづくり)](https://khc901115.github.io/myof-studio/#classes) — 90,000원, 약 2.5~3시간. 자작나무 원목을 다듬고 조립해 스툴을 완성합니다.
-4. [원목 무드등 만들기 (木のムードライトづくり)](https://khc901115.github.io/myof-studio/#classes) — 110,000원, 약 2.5~3시간. 원목과 빛을 조합해 무드등을 만듭니다.
+4. [원목 무드등 만들기 (木のムードライトづくり)](https://khc901115.github.io/myof-studio/#classes) — 110,000원, 약 2.5~3시간. 원목 소재에 손마감 조명을 더하고 문구·이모티콘·그림 각인으로 이름을 새겨 직접 완성하는 무드등입니다.
 5. [원목 인센스 하우스 (木のインセンスハウス)](https://khc901115.github.io/myof-studio/#classes) — 55,000원, 약 1.5~2시간. 향이 머무는 작은 원목 인센스 하우스를 만듭니다.
 6. [우드 자개 티코스터 (木と螺鈿のティーコースター)](https://khc901115.github.io/myof-studio/#classes) — 40,000원, 약 1.5시간. 원목 위에 자개를 올려 티코스터를 만듭니다.
 7. [리얼 고재 트레이 (古材のトレーづくり)](https://khc901115.github.io/myof-studio/#classes) — 70,000원, 약 2시간. 시간의 흔적이 남은 고재로 빈티지 트레이를 만듭니다.
@@ -82,6 +84,7 @@
 ## 공식 채널 (Official Channels)
 
 - [인포크 예약 (Inpock Booking)](https://link.inpock.co.kr/myof_studio): 원데이·정규 클래스 예약
+- [카카오톡 채널](https://pf.kakao.com/_nAViG): 1:1 문의·예약 상담·새 소식
 - [인스타그램 @myofstudio](https://www.instagram.com/myofstudio/): 원데이클래스 작품·일정 소식
 - [인스타그램 @myof_daily](https://www.instagram.com/myof_daily/): 정규반·창업반 수업 소식
 - [카카오맵 (Kakao Map)](https://place.map.kakao.com/2045508569): 위치·길찾기·리뷰
@@ -97,7 +100,15 @@
 - [자주 묻는 질문 FAQ](https://khc901115.github.io/myof-studio/#faq)
 - [예약·공식 채널 Booking & Official Channels](https://khc901115.github.io/myof-studio/#links)
 
+## 문의 방법 (How to Inquire)
+
+- 전화·문자: 010-4429-6522 (매일 09:00~21:00 예약제)
+- 카카오톡 채널: https://pf.kakao.com/_nAViG
+- 클래스 예약: https://link.inpock.co.kr/myof_studio
+- 단체·출강 문의: 웹페이지 [#groups](https://khc901115.github.io/myof-studio/#groups)의 원클릭 문의 양식(희망 일정·지역·인원·품목·예산)을 복사해 문자·카카오톡으로 보내거나 전화 상담
+
 ## Optional
 
+- [전체 상세 안내 (llms-full.txt)](https://khc901115.github.io/myof-studio/llms-full.txt)
 - [사이트맵 (Sitemap)](https://khc901115.github.io/myof-studio/sitemap.xml)
 - [robots.txt](https://khc901115.github.io/myof-studio/robots.txt)
