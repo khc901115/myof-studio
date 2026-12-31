@@ -3,33 +3,33 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://khc901115.github.io/myof-studio/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://khc901115.github.io/myof-studio/assets/board3-2-feed-20261216.jpg</image:loc>
-      <image:title>손잡이 월넛 원목 도마 — Walnut cutting board with handle</image:title>
-      <image:caption>이름·날짜 각인을 넣은 손잡이형 월넛 원목 도마</image:caption>
+      <image:title>손잡이 월넛 원목 도마 (持ち手付きウォールナットまな板)</image:title>
+      <image:caption>이름·날짜를 각인한 손잡이형 월넛 원목 도마</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://khc901115.github.io/myof-studio/assets/board3-1-feed-20261216.jpg</image:loc>
-      <image:title>원형 월넛 원목 도마 — Round walnut cutting board</image:title>
+      <image:title>원형 월넛 원목 도마 (丸いウォールナットまな板)</image:title>
     </image:image>
     <image:image>
       <image:loc>https://khc901115.github.io/myof-studio/assets/board3-3-feed-20261216.jpg</image:loc>
-      <image:title>패턴 원목 도마 — Patterned walnut board</image:title>
+      <image:title>패턴 원목 도마 (模様入りウォールナットまな板)</image:title>
     </image:image>
     <image:image>
       <image:loc>https://khc901115.github.io/myof-studio/assets/board2-1-walnut-20261215.jpg</image:loc>
-      <image:title>각인 도마 · 월넛 — Engraved walnut board</image:title>
+      <image:title>각인 도마 · 월넛 (刻印入りウォールナットまな板)</image:title>
     </image:image>
     <image:image>
       <image:loc>https://khc901115.github.io/myof-studio/assets/tray-panda-std.jpg</image:loc>
-      <image:title>팬더 픽셀 타일 트레이 — Panda pixel tile tray</image:title>
+      <image:title>팬더 픽셀 타일 트레이 (パンダのピクセルタイルトレー)</image:title>
     </image:image>
     <image:image>
       <image:loc>https://khc901115.github.io/myof-studio/assets/tray2-handle-sky-20261215.jpg</image:loc>
-      <image:title>스카이 손잡이 타일 트레이 — Sky blue tile tray with handles</image:title>
+      <image:title>스카이 손잡이 타일 트레이 (スカイブルーの持ち手付きタイルトレー)</image:title>
     </image:image>
   </url>
 </urlset>
