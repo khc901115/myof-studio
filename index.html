@@ -1067,6 +1067,15 @@
     body{background:#fff}
   }
 </style>
+
+<!-- Google Analytics 4 (GA4) — 측정 ID: G-DFT2QHXLZR -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DFT2QHXLZR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DFT2QHXLZR');
+</script>
 </head>
 <body>
 <a class="skip" href="#main"><span class="ko">본문 바로가기</span><span class="ja">本文へスキップ</span></a>
@@ -2019,6 +2028,148 @@
   // Year
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+})();
+</script>
+
+<!-- GA4 경량 전환 추적: 유입 채널 감지(channel_detected) · CTA 클릭(cta_click) · 언어 전환(lang_switch) -->
+<script>
+(function () {
+  'use strict';
+
+  function gtagSend(name, params) {
+    try {
+      if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+    } catch (e) {}
+  }
+  function currentLang() {
+    return document.documentElement.getAttribute('lang') === 'ja' ? 'ja' : 'ko';
+  }
+  function hostIs(host, domain) {
+    return host === domain || host.slice(-(domain.length + 1)) === '.' + domain;
+  }
+
+  // 1) 유입 채널 감지 — utm_source 우선, 없으면 document.referrer 호스트로 구분
+  var UTM_GROUP = {
+    instagram: 'social_instagram',
+    instagram_daily: 'social_instagram',
+    naver_blog: 'naver_blog',
+    kakao_channel: 'kakao_channel',
+    daangn: 'daangn',
+    qr_card: 'qr_card',
+    timeout_seoul: 'media_timeout',
+    esquire_korea: 'media_esquire',
+    mindtrip: 'media_mindtrip',
+    corner: 'media_corner',
+    b2b_email: 'b2b_email',
+    airbnb: 'platform_airbnb',
+    mokaclass: 'platform_mokaclass',
+    somsidang: 'platform_somsidang',
+    frip: 'platform_frip',
+    google_business: 'gbp',
+    bing_places: 'bing_places',
+    chatgpt_business_hub: 'chatgpt_hub'
+  };
+
+  function groupFromHost(host) {
+    if (!host) return '';
+    if (hostIs(host, 'chatgpt.com') || hostIs(host, 'chat.openai.com') || hostIs(host, 'openai.com')) return 'ai_chatgpt';
+    if (hostIs(host, 'perplexity.ai')) return 'ai_perplexity';
+    if (hostIs(host, 'claude.ai')) return 'ai_claude';
+    if (hostIs(host, 'gemini.google.com')) return 'ai_gemini';
+    if (hostIs(host, 'copilot.microsoft.com') || hostIs(host, 'copilot.bing.com')) return 'ai_copilot';
+    if (hostIs(host, 'bing.com')) return 'search_bing';
+    if (hostIs(host, 'google.com') || /^(www\.)?google\.[a-z]{2,3}(\.[a-z]{2})?$/.test(host)) return 'search_google';
+    if (hostIs(host, 'pf.kakao.com')) return 'kakao_channel';
+    if (hostIs(host, 'blog.naver.com')) return 'naver_blog';
+    if (hostIs(host, 'place.map.kakao.com') || hostIs(host, 'map.kakao.com') || hostIs(host, 'kakao.com')) return 'kakaomap';
+    if (hostIs(host, 'map.naver.com') || hostIs(host, 'place.naver.com') || hostIs(host, 'm.place.naver.com')) return 'naver_map';
+    if (hostIs(host, 'naver.com')) return 'search_naver';
+    if (hostIs(host, 'instagram.com') || hostIs(host, 'l.instagram.com')) return 'social_instagram';
+    if (hostIs(host, 'toodoo.kr')) return 'toodoo';
+    if (hostIs(host, 'foursquare.com')) return 'foursquare';
+    return 'referral_other';
+  }
+
+  function detectChannel() {
+    var utmSource = '';
+    try {
+      utmSource = (new URLSearchParams(window.location.search).get('utm_source') || '').toLowerCase().trim();
+    } catch (e) {}
+    var refHost = '';
+    if (document.referrer) {
+      try { refHost = new URL(document.referrer).hostname.toLowerCase(); } catch (e) {}
+    }
+    if (refHost === window.location.hostname.toLowerCase()) refHost = '';
+    var group = '';
+    if (utmSource) group = UTM_GROUP[utmSource] || ('utm_' + utmSource.replace(/[^a-z0-9_]+/g, '_'));
+    if (!group && refHost) group = groupFromHost(refHost);
+    if (!group) group = 'direct';
+    gtagSend('channel_detected', {
+      source_group: group,
+      lang: currentLang(),
+      referrer_host: refHost || '(none)',
+      utm_source: utmSource || '(none)',
+      landing_path: window.location.pathname || '/'
+    });
+  }
+
+  // 2) 전환 클릭 추적 — 인포크 예약·카카오톡·네이버 블로그·카카오맵·인스타그램·전화·문자·양식 복사·언어 전환
+  var CTA_RULES = [
+    { re: /link\.inpock\.co\.kr/i, type: 'booking', target: 'inpock' },
+    { re: /pf\.kakao\.com/i, type: 'kakao_channel', target: 'kakao' },
+    { re: /blog\.naver\.com/i, type: 'naver_blog', target: 'naver_blog' },
+    { re: /place\.map\.kakao\.com/i, type: 'kakaomap', target: 'kakaomap' },
+    { re: /instagram\.com/i, type: 'instagram', target: 'instagram' }
+  ];
+  function ctaFromHref(href) {
+    if (/^tel:/i.test(href)) return { type: 'phone', target: 'phone' };
+    if (/^sms:/i.test(href)) return { type: 'sms', target: 'sms' };
+    for (var i = 0; i < CTA_RULES.length; i++) {
+      if (CTA_RULES[i].re.test(href)) return CTA_RULES[i];
+    }
+    return null;
+  }
+  function ctaSection(el, href) {
+    try {
+      var m = /[?&]utm_content=([^&#]+)/.exec(href || '');
+      if (m) return decodeURIComponent(m[1]);
+    } catch (e) {}
+    var sec = el.closest ? el.closest('section[id], header[id], footer[id], nav[id]') : null;
+    if (sec && sec.id) return sec.id;
+    var any = el.closest ? el.closest('[id]') : null;
+    return (any && any.id) ? any.id : 'unknown';
+  }
+
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('a,button') : null;
+    if (!el) return;
+    if (el.id === 'lang-toggle') {
+      var newLang = currentLang();
+      gtagSend('lang_switch', { lang: newLang, from_lang: newLang === 'ja' ? 'ko' : 'ja' });
+      return;
+    }
+    if (el.id === 'copy-b2b') {
+      gtagSend('cta_click', { cta_type: 'b2b_form_copy', cta_target: 'clipboard', cta_section: 'b2b_inquiry', lang: currentLang() });
+      return;
+    }
+    if (el.id === 'copy-addr') {
+      gtagSend('cta_click', { cta_type: 'copy_address', cta_target: 'clipboard', cta_section: 'location', lang: currentLang() });
+      return;
+    }
+    if (el.tagName !== 'A') return;
+    var href = el.getAttribute('href') || '';
+    var cta = ctaFromHref(href);
+    if (!cta) return;
+    gtagSend('cta_click', {
+      cta_type: cta.type,
+      cta_target: cta.target,
+      cta_section: ctaSection(el, href),
+      lang: currentLang(),
+      transport_type: 'beacon'
+    });
+  });
+
+  detectChannel();
 })();
 </script>
 </body>
